@@ -1,0 +1,3 @@
+1020.0,Food,12-3-2026,Lunch
+1000.0,Food,9-3-2025,Dinner
+2000.0,travel,4-4-2026,Lunch
